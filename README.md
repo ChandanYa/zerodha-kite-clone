@@ -1,70 +1,27 @@
-# Getting Started with Create React App
+# Zerodha Kite Dashboard Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React.js clone of the Zerodha Kite trading platform dashboard UI. This project replicates the post-login interface of India's largest stock brokerage platform with focus on charts layout, sidebar navigation, portfolio summary, and order placement interface.
 
-## Available Scripts
+![Zerodha Kite Clone](https://img.shields.io/badge/React-18.2.0-blue) ![Status](https://img.shields.io/badge/Status-Development-yellow)
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- **Authentic Sidebar Navigation** - Complete menu with active states matching Zerodha's dark theme
+- **Market Watch** - Real-time stock prices with watchlist functionality
+- **Interactive Charts** - Trading chart area with timeframe controls (placeholder for integration)
+- **Portfolio Summary** - Holdings overview with P&L calculations
+- **Order Placement Panel** - Complete buy/sell interface with form validation
+- **Responsive Header** - Search functionality, market status, and user menu
+- **Zerodha Design System** - Faithful recreation of the original UI/UX
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Frontend Framework**: React.js 18.2.0
+- **Routing**: React Router DOM
+- **Charts**: Chart.js & React-Chartjs-2
+- **Icons**: Lucide React
+- **Date Utilities**: Date-fns
+- **Additional Charts**: Recharts
+- **Styling**: Pure CSS (No Tailwind)
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📁 Project Structure
